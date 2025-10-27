@@ -1,0 +1,85 @@
+{
+  "assets" : [
+
+  ],
+  "spine" : [
+    {
+      "children" : [
+        {
+          "createdAt" : "2023-06-15T13:01:19Z",
+          "id" : "91DD5054-6A20-4201-9E3A-0752E64A3BAD",
+          "metadata" : {
+            "includeInCompile" : true
+          },
+          "modifiedAt" : "2023-06-15T13:01:19Z",
+          "name" : "Cover",
+          "type" : "cover"
+        },
+        {
+          "createdAt" : "2025-10-27T16:38:20Z",
+          "id" : "DF72F191-CE57-43E6-813F-3F19FFEF616A",
+          "metadata" : {
+            "fileExtension" : "md",
+            "includeInCompile" : true
+          },
+          "modifiedAt" : "2025-10-27T17:35:38Z",
+          "name" : "How to Flutter",
+          "type" : "text"
+        },
+        {
+          "createdAt" : "2025-10-27T17:03:06Z",
+          "id" : "F55BA84A-8D03-4DED-A37A-943D8CDA935B",
+          "metadata" : {
+            "fileExtension" : "md",
+            "includeInCompile" : true
+          },
+          "modifiedAt" : "2025-10-27T17:47:16Z",
+          "name" : "Table of Contents",
+          "type" : "text"
+        },
+        {
+          "createdAt" : "2025-10-27T17:36:27Z",
+          "id" : "7D67B28E-384A-4987-AB30-F6EFC92CEFF5",
+          "metadata" : {
+            "fileExtension" : "md",
+            "includeInCompile" : true
+          },
+          "modifiedAt" : "2025-10-27T21:16:01Z",
+          "name" : "How to create a Flutter project",
+          "type" : "text"
+        }
+      ],
+      "createdAt" : "2025-10-27T16:36:38Z",
+      "id" : "9973ED98-B7C4-488B-B0EC-ECD4B318D7CS",
+      "modifiedAt" : "2025-10-27T16:36:38Z",
+      "name" : "Manuscript",
+      "type" : "documentFolder"
+    },
+    {
+      "children" : [
+        {
+          "createdAt" : "2025-10-27T16:57:52Z",
+          "id" : "7E45A97D-D749-464A-88BA-1AB01D9A6342",
+          "metadata" : {
+            "deletedFrom" : {
+              "indexes" : [
+                0,
+                2
+              ]
+            },
+            "fileExtension" : "md",
+            "includeInCompile" : true
+          },
+          "modifiedAt" : "2025-10-27T16:57:52Z",
+          "name" : "Untitled",
+          "type" : "text"
+        }
+      ],
+      "createdAt" : "2025-10-27T16:36:38Z",
+      "id" : "JID4B318-E646-4E61-A2B1-E2EEBF662F96",
+      "modifiedAt" : "2025-10-27T16:36:38Z",
+      "name" : "Trash",
+      "type" : "trashFolder"
+    }
+  ]
+}

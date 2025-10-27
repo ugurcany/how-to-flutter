@@ -1,0 +1,32 @@
+{
+  "authors" : [
+    {
+      "name" : "Ugurcan Yildirim"
+    }
+  ],
+  "contributors" : [
+
+  ],
+  "copyright" : "",
+  "createdAt" : "2025-10-27T16:36:38Z",
+  "description" : "",
+  "identifier" : {
+    "type" : "uuid",
+    "value" : "CF71D5FF-5808-4386-93E3-E48BCBCBC089"
+  },
+  "language" : "en",
+  "modifiedAt" : "2025-10-27T17:35:27Z",
+  "pageFooter" : {
+    "leftSide" : 1,
+    "rightSide" : 2
+  },
+  "publishedAt" : "2025-10-27",
+  "publisher" : "",
+  "subjects" : [
+    "Flutter",
+    "Dart",
+    "Cross-Platform",
+    "App Development"
+  ],
+  "title" : "How to Flutter"
+}

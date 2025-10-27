@@ -1,0 +1,259 @@
+{
+  "styles" : {
+    "blockquote" : {
+      "paragraphStyle" : {
+        "alignment" : "left",
+        "firstLineHeadIndent" : 15,
+        "headIndent" : 15,
+        "hyphenationFactor" : 0,
+        "lineHeightMultiple" : 1.3,
+        "lineSpacing" : 0,
+        "paragraphSpacing" : 10,
+        "paragraphSpacingBefore" : 10,
+        "tabStops" : {
+          "alignment" : "left",
+          "location" : 336
+        }
+      }
+    },
+    "code" : {
+      "backgroundColor" : {
+        "alpha" : 1,
+        "blue" : 0.9686274509803922,
+        "green" : 0.9686274509803922,
+        "red" : 0.9686274509803922
+      },
+      "font" : {
+        "isDownloadable" : false,
+        "name" : "Menlo-Regular",
+        "size" : 14
+      },
+      "foregroundColor" : {
+        "alpha" : 1,
+        "blue" : 0.260520637,
+        "green" : 0.2605243921,
+        "red" : 0.2605174184
+      },
+      "paragraphStyle" : {
+        "alignment" : "left",
+        "firstLineHeadIndent" : 15,
+        "headIndent" : 15,
+        "hyphenationFactor" : 0,
+        "lineHeightMultiple" : 1,
+        "lineSpacing" : 0,
+        "paragraphSpacing" : 5,
+        "paragraphSpacingBefore" : 5,
+        "tabStops" : {
+          "alignment" : "left",
+          "location" : 336
+        }
+      }
+    },
+    "document" : {
+      "paragraphStyle" : {
+        "alignment" : "natural",
+        "firstLineHeadIndent" : 0,
+        "headIndent" : 0,
+        "hyphenationFactor" : 0,
+        "lineHeightMultiple" : 1.2,
+        "lineSpacing" : 0,
+        "paragraphSpacing" : 8,
+        "paragraphSpacingBefore" : 8,
+        "tabStops" : {
+          "alignment" : "left",
+          "location" : 336
+        }
+      }
+    },
+    "h1" : {
+      "font" : {
+        "isDownloadable" : false,
+        "name" : "Optima-ExtraBlack",
+        "size" : 48
+      },
+      "paragraphStyle" : {
+        "alignment" : "center",
+        "firstLineHeadIndent" : 0,
+        "headIndent" : 0,
+        "hyphenationFactor" : 0,
+        "lineHeightMultiple" : 0,
+        "lineSpacing" : 0,
+        "paragraphSpacing" : 10,
+        "paragraphSpacingBefore" : 10,
+        "tabStops" : {
+          "alignment" : "left",
+          "location" : 336
+        }
+      }
+    },
+    "h2" : {
+      "font" : {
+        "isDownloadable" : false,
+        "name" : "Optima-Bold",
+        "size" : 24
+      },
+      "paragraphStyle" : {
+        "alignment" : "center",
+        "firstLineHeadIndent" : 0,
+        "headIndent" : 0,
+        "hyphenationFactor" : 0,
+        "lineHeightMultiple" : 0,
+        "lineSpacing" : 0,
+        "paragraphSpacing" : 0,
+        "paragraphSpacingBefore" : 0,
+        "tabStops" : {
+          "alignment" : "left",
+          "location" : 336
+        }
+      }
+    },
+    "h3" : {
+      "font" : {
+        "isDownloadable" : false,
+        "name" : "Optima-Bold",
+        "size" : 20
+      }
+    },
+    "h4" : {
+      "font" : {
+        "isDownloadable" : false,
+        "name" : "Optima-Bold",
+        "size" : 16
+      }
+    },
+    "h5" : {
+      "font" : {
+        "isDownloadable" : false,
+        "name" : "Optima-Italic",
+        "size" : 14
+      },
+      "paragraphStyle" : {
+        "alignment" : "center",
+        "firstLineHeadIndent" : 0,
+        "headIndent" : 0,
+        "hyphenationFactor" : 0,
+        "lineHeightMultiple" : 0,
+        "lineSpacing" : 0,
+        "paragraphSpacing" : 0,
+        "paragraphSpacingBefore" : 0,
+        "tabStops" : {
+          "alignment" : "left",
+          "location" : 336
+        }
+      }
+    },
+    "h6" : {
+      "font" : {
+        "isDownloadable" : false,
+        "name" : "Optima-Bold",
+        "size" : 12
+      },
+      "paragraphStyle" : {
+        "alignment" : "right",
+        "firstLineHeadIndent" : 0,
+        "headIndent" : 0,
+        "hyphenationFactor" : 0,
+        "lineHeightMultiple" : 0,
+        "lineSpacing" : 0,
+        "paragraphSpacing" : 0,
+        "paragraphSpacingBefore" : 0,
+        "tabStops" : {
+          "alignment" : "left",
+          "location" : 336
+        }
+      }
+    },
+    "inlineCode" : {
+      "font" : {
+        "isDownloadable" : false,
+        "name" : "Menlo-Regular",
+        "size" : 14
+      }
+    },
+    "link" : {
+      "foregroundColor" : {
+        "alpha" : 1,
+        "blue" : 0.996078431372549,
+        "green" : 0.4117647058823529,
+        "red" : 0.023529411764705882
+      },
+      "underlineStyle" : 1
+    },
+    "orderedList" : {
+      "font" : {
+        "isDownloadable" : false,
+        "name" : "Helvetica",
+        "size" : 14
+      },
+      "listStyleFormat" : "%@.",
+      "listStyleType" : "numbered",
+      "paragraphStyle" : {
+        "alignment" : "natural",
+        "firstLineHeadIndent" : 30,
+        "headIndent" : 0,
+        "hyphenationFactor" : 0,
+        "lineHeightMultiple" : 1.2,
+        "lineSpacing" : 0,
+        "paragraphSpacing" : 5,
+        "paragraphSpacingBefore" : 5,
+        "tabStops" : {
+          "alignment" : "left",
+          "location" : 336
+        }
+      }
+    },
+    "paragraph" : {
+      "font" : {
+        "isDownloadable" : false,
+        "name" : "PTSerif-Regular",
+        "size" : 16
+      },
+      "foregroundColor" : {
+        "alpha" : 1,
+        "blue" : 0.1298439503,
+        "green" : 0.1298461258,
+        "red" : 0.1298420429
+      },
+      "paragraphStyle" : {
+        "alignment" : "justified",
+        "firstLineHeadIndent" : 20,
+        "headIndent" : 0,
+        "hyphenationFactor" : 1,
+        "lineHeightMultiple" : 0,
+        "lineSpacing" : 0,
+        "paragraphSpacing" : 10,
+        "paragraphSpacingBefore" : 10,
+        "tabStops" : {
+          "alignment" : "left",
+          "location" : 336
+        }
+      }
+    },
+    "strikethrough" : {
+      "strikethroughStyle" : 1
+    },
+    "unorderedList" : {
+      "font" : {
+        "isDownloadable" : false,
+        "name" : "Helvetica",
+        "size" : 14
+      },
+      "listStyleFormat" : "%@",
+      "listStyleType" : "●",
+      "paragraphStyle" : {
+        "alignment" : "natural",
+        "firstLineHeadIndent" : 30,
+        "headIndent" : 0,
+        "hyphenationFactor" : 0,
+        "lineHeightMultiple" : 1.2,
+        "lineSpacing" : 0,
+        "paragraphSpacing" : 5,
+        "paragraphSpacingBefore" : 5,
+        "tabStops" : {
+          "alignment" : "left",
+          "location" : 336
+        }
+      }
+    }
+  }
+}
